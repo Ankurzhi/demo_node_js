@@ -1,0 +1,5 @@
+const data=require("./module.js")
+console.log(data.sum(23,44))
+console.log(data.sub(27,22))
+console.log(data.mult(2,22))
+console.log(data.div(88,22))
